@@ -1,0 +1,12 @@
+# Local/private files
+*.pdf
+*.docx
+*.xlsx
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.vscode/
+.idea/
